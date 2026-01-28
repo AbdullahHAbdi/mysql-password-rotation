@@ -1,0 +1,15 @@
+# Sensitive files - DON'T upload to GitHub!
+mysql_secret_password.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
