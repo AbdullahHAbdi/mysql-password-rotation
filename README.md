@@ -1,4 +1,4 @@
-# MySQL Password Rotation Automation
+# Python Mysql Credential Rotation 
 
 ## 📋 Overview
 A Python automation script that securely rotates MySQL database passwords, demonstrating automated security credential management and database administration skills.
